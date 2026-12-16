@@ -134,14 +134,17 @@ nav ul li:not(.booking) a:hover {
 }
 
 section {
-
   position: relative;
-  top: 15px;
+  top: 5px;
   left: 20px;
-  height: 85vh;
+  height: 80vh;
   width: 95%;
-  border: 1px solid black;
   border-radius: 30px;
+  background: linear-gradient(
+  to bottom,
+  #F7F9F5 0%,
+  #4B9EAB 70%,
+  #0A566A 100%);
 }
 
 .glass {
