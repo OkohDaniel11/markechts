@@ -33,7 +33,7 @@ if (sun && window.gsap) {
       gsap.to(sun, {
         scale: 1.08,
         boxShadow:
-          "0 0 38px rgba(242, 184, 75, 0.56), 0 0 120px rgba(217, 156, 63, 0.34), inset -18px -22px 48px rgba(177, 125, 45, 0.16), inset 15px 12px 30px rgba(255, 240, 190, 0.22)",
+          "0 0 38px rgba(232, 164, 90, 0.58), 0 0 120px rgba(184, 95, 67, 0.32), inset -18px -22px 48px rgba(150, 78, 53, 0.18), inset 15px 12px 30px rgba(255, 202, 145, 0.22)",
         duration: 0.45,
         ease: "power2.out",
       });
@@ -44,7 +44,7 @@ if (sun && window.gsap) {
         x: 0,
         scale: 1,
         boxShadow:
-          "0 0 28px rgba(242, 184, 75, 0.38), 0 0 85px rgba(217, 156, 63, 0.24), inset -18px -22px 48px rgba(177, 125, 45, 0.16), inset 15px 12px 30px rgba(255, 240, 190, 0.18)",
+          "0 0 28px rgba(232, 164, 90, 0.42), 0 0 85px rgba(184, 95, 67, 0.22), inset -18px -22px 48px rgba(150, 78, 53, 0.18), inset 15px 12px 30px rgba(255, 202, 145, 0.18)",
         duration: 0.55,
         ease: "power3.out",
         onComplete: () => sunEntrance.resume(),
@@ -68,7 +68,7 @@ if (sun && window.gsap) {
       gsap.to(sun, {
         scale: 1.06,
         boxShadow:
-          "0 0 38px rgba(242, 184, 75, 0.56), 0 0 120px rgba(217, 156, 63, 0.34)",
+          "0 0 38px rgba(232, 164, 90, 0.58), 0 0 120px rgba(184, 95, 67, 0.32)",
         duration: 0.45,
       });
     });

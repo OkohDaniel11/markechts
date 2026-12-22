@@ -1,6 +1,7 @@
 body {
   background: #F7F9F5;
   color: white;
+  font-family: "Montserrat", sans-serif;
 }
 
 .montserrat {
@@ -194,6 +195,8 @@ nav ul li:not(.booking) a:hover {
   padding: 10px 18px;
   overflow: hidden;
   cursor: pointer;
+  color: #F7F9F5;
+  background: #123D48;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   transition: width 0.35s ease, background 0.3s ease;
 }
@@ -246,19 +249,13 @@ nav ul li:not(.booking) a:hover {
   position: relative;
   width: 100%;
   height: 100%;
-  border: 1px solid rgba(255, 238, 190, 0.55);
   border-radius: 50%;
   cursor: pointer;
   pointer-events: auto;
   outline: none;
   background:
-    radial-gradient(circle at 38% 32%, rgba(255, 246, 205, 0.7) 0 5%, transparent 18%),
-    radial-gradient(circle at 50% 50%, #FFF0BE 0 18%, #F7D27D 48%, #F2B84B 72%, #D99C3F 100%);
-  box-shadow:
-    0 0 28px rgba(242, 184, 75, 0.38),
-    0 0 85px rgba(217, 156, 63, 0.24),
-    inset -18px -22px 48px rgba(177, 125, 45, 0.16),
-    inset 15px 12px 30px rgba(255, 240, 190, 0.18);
+    radial-gradient(circle at 38% 32%, rgba(255, 226, 170, 0.48) 0 6%, transparent 22%),
+    radial-gradient(circle at 50% 48%, #F4C875 0 18%, #eab379 48%, #ffa86d 72%, #fab457 100%);
   isolation: isolate;
 }
 
@@ -272,16 +269,14 @@ nav ul li:not(.booking) a:hover {
 
 .sunContainer .sun::before {
   inset: -38px;
-  border: 1px solid rgba(247, 210, 125, 0.18);
-  box-shadow: 0 0 45px rgba(242, 184, 75, 0.14);
+  box-shadow: 0 0 45px rgba(216, 132, 77, 0.16);
   z-index: -1;
 }
 
 .sunContainer .sun::after {
   inset: 9%;
   background:
-    radial-gradient(circle at 68% 24%, rgba(255, 255, 255, 0.18), transparent 30%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+    radial-gradient(circle at 68% 24%, rgba(255, 255, 255, 0), transparent 30%);
   mix-blend-mode: screen;
 }
 
