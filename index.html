@@ -7,6 +7,10 @@
       name="description"
       content="Find inspiring places, thoughtful travel guides, and ideas for your next escape."
     >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <title>Travel Site</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,12 +44,12 @@
       </header>
 
       <!--Landing Section-->
-      <section>
+      <section class="LandingSection">
         <article>
-          <div>
+          <div class="headLBox">
             <h1> Sun Up to Sound Down</h1>
 
-            <div>
+            <div class="landingParaCon">
               <p>
                 Make your Summer an 
                 Event you never forget!!
@@ -53,11 +57,20 @@
             </div>
           </div>
 
-          <div>
-            <p> Explore</p>
+          <div class="exButton">
+            <button>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              <span>Explore</span>
+            </button>
           </div>
         </article>
+
+        <div class="sunContainer">
+          <div class="sun" role="img" aria-label="A stylized sun" tabindex="0"></div>
+        </div>
       </section>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="Assets/js/main.js"></script>
   </body>
 </html>
